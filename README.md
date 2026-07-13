@@ -3,9 +3,9 @@
 A simple kanban board written in C and OpenGL
 
 ## Building
-Only Desktop and Web is supported.
+Only Desktop and Web is supported. On Windows, MSYS2 should work.
 
-### Desktop (Linux)
+### Desktop
 ```
 CC=clang CXX=clang++ meson setup bin/desktop-debug
 meson compile -C bin/desktop-debug
