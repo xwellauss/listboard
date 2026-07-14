@@ -2,7 +2,10 @@ listboard_inc = include_directories('.')
 
 listboard_src = files(
   'main.c',
-  'main_scene.c'
+  'main_scene.c',
+  'list.c',
+  'list_item.c',
+  'board.c',
 )
 
 listboard_c_args = []

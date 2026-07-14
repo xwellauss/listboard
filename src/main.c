@@ -21,7 +21,7 @@ int main()
 	config.window_height = WINDOW_HEIGHT;
 	config.enable_ui = true;
 	config.enable_network = false;
-	config.enable_audio = true;
+	config.enable_audio = false;
 	config.font_path = UI_FONT_FILE;
 
 	engine_init(config);
