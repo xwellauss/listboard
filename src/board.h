@@ -7,6 +7,8 @@ typedef struct
 	const char* name;
 	List* lists;
 
+	UITextInputState list_name_input;
+
 	bool add_button_clicked;
 } Board;
 

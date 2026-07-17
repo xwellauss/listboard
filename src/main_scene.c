@@ -1,6 +1,5 @@
 #include "main_scene.h"
 
-#include <minwindef.h>
 #include <starlight/core/window/input.h>
 #include <starlight/core/ui/ui.h>
 #include <starlight/core/ui/style.h>
