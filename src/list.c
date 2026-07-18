@@ -31,11 +31,12 @@ void list_init_style()
 	list_style.base.layout.direction = UI_LAYOUT_TOP_TO_BOTTOM;
 	list_style.base.layout.child_alignment_x = UI_LAYOUT_ALIGN_X_CENTER;
 	list_style.base.layout.sizing.x = ui_style_size_fixed(250);
-	list_style.base.layout.sizing.y = ui_style_size_grow(0, 0);
+	list_style.base.layout.sizing.y = ui_style_size_fit(0, 0);
 
 	list_item_style = ui_style_text_get_default();
 	list_item_style.base.bg_color = hex_to_rgba("#444444", 1.0f);
 	list_item_style.base.fg_color = hex_to_rgba("#ffffff", 1.0f);
+	list_item_style.base.layout.child_alignment_x = UI_LAYOUT_ALIGN_X_CENTER;
 	list_item_style.base.layout.sizing.x = ui_style_size_grow(0, 0);
 	list_item_style.base.layout.sizing.y = ui_style_size_fit(0, 32);
 

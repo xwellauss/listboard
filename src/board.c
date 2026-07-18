@@ -75,6 +75,7 @@ void board_render(Board* board)
 
 	ui_style_push(&input_container);
 	ui_container_begin("List Input Container", NULL);
+	
 	ui_style_push(&add_list_button_style);
 	ui_widget_button("Add List", &board->add_button_clicked);
 	ui_style_pop();
@@ -82,6 +83,7 @@ void board_render(Board* board)
 	ui_style_push(&list_name_input_style);
 	ui_widget_text_input("List Name", &board->list_name_input);
 	ui_style_pop();
+
 	ui_container_end();
 	ui_style_pop();
 
