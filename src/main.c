@@ -9,11 +9,11 @@
 #define WINDOW_TITLE "Listboard"
 #define WINDOW_WIDTH 1280
 #define WINDOW_HEIGHT 720
-#define UI_FONT_FILE "fonts/ubuntu-nerd-font.ttf"
+#define UI_FONT_FILE "assets/fonts/ubuntu-nerd-font.ttf"
 
 int main()
 {
-	if(strlen(ASSETS_DIR) > 0) chdir(ASSETS_DIR);
+	if(strlen(APPDIR) > 0) chdir(APPDIR);
 
 	EngineConfig config = {0};
 	config.window_title = WINDOW_TITLE;
